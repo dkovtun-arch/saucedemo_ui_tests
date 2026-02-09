@@ -33,3 +33,7 @@ class BasePage:
     def get_count(self, locator: str) -> int:
         self.logger.info("Get count for %s", locator)
         return self.page.locator(locator).count()
+
+    def get_title(self) -> str:
+        self.logger.info("Get page title")
+        return self.page.title()

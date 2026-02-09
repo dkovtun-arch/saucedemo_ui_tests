@@ -2,6 +2,7 @@ class ProductsLocators:
     INVENTORY_ITEMS = ".inventory_item"
     INVENTORY_ITEM_NAME = ".inventory_item_name"
     INVENTORY_ITEM_PRICE = ".inventory_item_price"
+    INVENTORY_ITEM_LINK = ".inventory_item_name a, .inventory_item_name"
     CART_LINK = ".shopping_cart_link"
     CART_BADGE = ".shopping_cart_badge"
     SORT_DROPDOWN = ".product_sort_container, [data-test='product_sort_container']"

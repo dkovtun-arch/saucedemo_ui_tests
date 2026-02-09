@@ -36,6 +36,9 @@ class ProductsPage(BasePage):
     def go_to_cart(self) -> None:
         self.click(ProductsLocators.CART_LINK)
 
+    def open_first_item_details(self) -> None:
+        self.page.locator(ProductsLocators.INVENTORY_ITEM_LINK).first.click()
+
     def sort_by(self, value: str) -> None:
         self.page.wait_for_url("**/inventory.html")
         self.page.locator(ProductsLocators.INVENTORY_ITEMS).first.wait_for(

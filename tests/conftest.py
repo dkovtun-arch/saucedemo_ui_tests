@@ -7,6 +7,7 @@ import pytest
 from config.config import BASE_URL, DEFAULT_TIMEOUT
 from pages.cart_page import CartPage
 from pages.login_page import LoginPage
+from pages.product_details_page import ProductDetailsPage
 from pages.products_page import ProductsPage
 from utils.data_generator import generate_checkout_data
 from utils.logger import configure_logging, flush_logs, reset_logs
@@ -75,6 +76,11 @@ def products_page(page, base_url) -> ProductsPage:
 @pytest.fixture
 def cart_page(page, base_url) -> CartPage:
     return CartPage(page, base_url)
+
+
+@pytest.fixture
+def product_details_page(page, base_url) -> ProductDetailsPage:
+    return ProductDetailsPage(page, base_url)
 
 
 @pytest.hookimpl(hookwrapper=True)

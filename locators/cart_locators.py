@@ -1,5 +1,8 @@
 class CartLocators:
     CART_ITEMS = ".cart_item"
+    CART_ITEM_NAME = ".inventory_item_name"
+    CART_ITEM_PRICE = ".inventory_item_price"
+    CONTINUE_SHOPPING = "[data-test='continue-shopping']"
     CHECKOUT_BUTTON = "[data-test='checkout']"
     REMOVE_BACKPACK = "[data-test='remove-sauce-labs-backpack']"
     FIRST_NAME = "[data-test='firstName']"
@@ -7,5 +10,9 @@ class CartLocators:
     POSTAL_CODE = "[data-test='postalCode']"
     CONTINUE_BUTTON = "[data-test='continue']"
     FINISH_BUTTON = "[data-test='finish']"
+    CANCEL_BUTTON = "[data-test='cancel']"
     COMPLETE_HEADER = ".complete-header"
     CHECKOUT_ERROR = "[data-test='error']"
+    SUMMARY_SUBTOTAL = ".summary_subtotal_label"
+    SUMMARY_TAX = ".summary_tax_label"
+    SUMMARY_TOTAL = ".summary_total_label"
