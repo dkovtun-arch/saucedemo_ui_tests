@@ -1,0 +1,12 @@
+class ProductsLocators:
+    INVENTORY_ITEMS = ".inventory_item"
+    INVENTORY_ITEM_NAME = ".inventory_item_name"
+    INVENTORY_ITEM_PRICE = ".inventory_item_price"
+    CART_LINK = ".shopping_cart_link"
+    CART_BADGE = ".shopping_cart_badge"
+    SORT_DROPDOWN = ".product_sort_container, [data-test='product_sort_container']"
+    ADD_TO_CART_BACKPACK = "[data-test='add-to-cart-sauce-labs-backpack']"
+    ADD_TO_CART_BIKE_LIGHT = "[data-test='add-to-cart-sauce-labs-bike-light']"
+    REMOVE_BACKPACK = "[data-test='remove-sauce-labs-backpack']"
+    MENU_BUTTON = "#react-burger-menu-btn"
+    LOGOUT_LINK = "#logout_sidebar_link"

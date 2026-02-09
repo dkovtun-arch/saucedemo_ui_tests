@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+htmlcov/
+.coverage
+.DS_Store
+reports/report.html
+reports/run.log
+reports/*.log
+.env

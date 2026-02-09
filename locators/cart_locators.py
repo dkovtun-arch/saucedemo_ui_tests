@@ -1,0 +1,11 @@
+class CartLocators:
+    CART_ITEMS = ".cart_item"
+    CHECKOUT_BUTTON = "[data-test='checkout']"
+    REMOVE_BACKPACK = "[data-test='remove-sauce-labs-backpack']"
+    FIRST_NAME = "[data-test='firstName']"
+    LAST_NAME = "[data-test='lastName']"
+    POSTAL_CODE = "[data-test='postalCode']"
+    CONTINUE_BUTTON = "[data-test='continue']"
+    FINISH_BUTTON = "[data-test='finish']"
+    COMPLETE_HEADER = ".complete-header"
+    CHECKOUT_ERROR = "[data-test='error']"
